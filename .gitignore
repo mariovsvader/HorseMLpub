@@ -1,0 +1,9 @@
+# data and outputs are rebuilt from the Kaggle dataset -- never committed
+cache/
+models/
+*.pkl
+*.npy
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
